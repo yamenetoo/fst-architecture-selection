@@ -56,6 +56,14 @@ $$\hat V=\frac{\mathrm{MS}_Z+\mathrm{MS}_\xi-\mathrm{MS}_E}{nR},$$
 
 with Satterthwaite degrees of freedom. The usual *seed-only* and *single-seed* standard errors each drop one component.
 
+## Experiment navigation and interpretation
+
+- [Backend agreement check](experiments/check_gpu.py): compares selected CPU and GPU calculations.
+- [Oracle risks](experiments/oracle.py), [simulation](experiments/sim.py) and [size grid](experiments/grid.py): random-feature experiments.
+- [Deep model training](experiments/deep/train_pool.py) and [pool analysis](experiments/deep/analyze_pool.py): trained-network experiments.
+
+Fixed-sequence FWER control requires a prespecified testing order, stopping at the first non-rejection, and valid level-alpha individual tests. The backend agreement check covers selected cases, not every hardware configuration or precision setting.
+
 ## Repository layout
 
 ```
