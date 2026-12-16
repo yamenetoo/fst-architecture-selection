@@ -168,3 +168,11 @@ If you use this code, please cite the article (details will be added after publi
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Compare related architecture-selection methods
+
+- [seqgrow](https://github.com/yamenetoo/seqgrow) — Sequential candidate admission with online FDR control.
+- [sup-score-growth](https://github.com/yamenetoo/sup-score-growth) — Multiplier-bootstrap sup-score tests for adding units.
+- [Artificial-Neural-Network-Analysis-Using-Statistical-Approaches](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches) — Statistical pruning and analysis of trained networks.
+
+If this software helps your research or teaching, consider starring the relevant repository and citing the applicable work.
